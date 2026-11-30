@@ -115,14 +115,14 @@ async fn main() {
     "assets/king_of_hearts2.png",
     "assets/king_of_spades2.png",
 ], None, None).await;
-    let mut dealers_cards = vec![
+    let  dealers_cards = vec![
         StillImage::from_preload(tm.get_preload("assets/card_back.png").unwrap(), 100.0, 200.0, 270.0, 100.0, true, 1.0),
         StillImage::from_preload(tm.get_preload("assets/card_front.png").unwrap(), 100.0, 200.0, 390.0, 100.0, true, 1.0),
         StillImage::from_preload(tm.get_preload("assets/card_back.png").unwrap(), 100.0, 200.0, 510.0, 100.0, true, 1.0),
         StillImage::from_preload(tm.get_preload("assets/card_back.png").unwrap(), 100.0, 200.0, 630.0, 100.0, true, 1.0),
     ];
 
-    let mut player_cards = vec![
+    let  player_cards = vec![
         StillImage::from_preload(tm.get_preload("assets/card_front.png").unwrap(), 100.0, 200.0, 270.0, 320.0, true, 1.0),
         StillImage::from_preload(tm.get_preload("assets/card_front.png").unwrap(), 100.0, 200.0, 390.0, 320.0, true, 1.0),
         StillImage::from_preload(tm.get_preload("assets/card_back.png").unwrap(), 100.0, 200.0, 510.0, 320.0, true, 1.0),
@@ -189,7 +189,11 @@ async fn main() {
                 }
             }
         }
-        if btn_hit.click() {}
+        if btn_hit.click() {
+
+
+            
+        }
         if btn_stand.click() {}
         if btn_exit.click() {
             break;
@@ -211,3 +215,4 @@ async fn main() {
         next_frame().await;
     }
 }
+
