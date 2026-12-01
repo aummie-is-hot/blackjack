@@ -16,6 +16,7 @@ use crate::ui::text_input::TextInput;
 use crate::utils::preload_image::TextureManager;
 use macroquad::prelude::*;
 use miniquad::date;
+use crate::utils::scale::use_virtual_resolution;
 /// Set up window settings before the app runs
 fn window_conf() -> Conf {
     Conf {
@@ -194,6 +195,7 @@ async fn main() {
     let mut player_score = 0;
     let mut dealer_score = 0;
     loop {
+          use_virtual_resolution(1024.0, 768.0);
         clear_background(DARKGREEN);
         //draw_grid(50.0, BROWN);
 
